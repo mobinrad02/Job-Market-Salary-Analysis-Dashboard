@@ -2,7 +2,7 @@
 This project features a comprehensive Power BI dashboard designed to analyze job posting trends and salary distributions across various technology roles. By visualizing historical posting data and comparing compensation structures, this tool provides actionable insights into the current state of the tech job market.
 
 ![](1.png)
-![](1.png)
+![](2.png)
 
 🚀 View the insights below to see how job counts and salaries vary by role and time.
 
